@@ -22,7 +22,15 @@ Since the code is closed-source, I have published a detailed architectural break
 
 ## 🔧 Open Source & Tools
 
-!!!
+### [KeyCrypt](https://github.com/theaaronn/keycrypt)
+**Stack:** Go (Standard Library)
+
+A minimalist CLI utility for generating cryptographically secure keys with support for multiple encoding specs (Hex, Base32, Base64, URL-Safe).
+*   **Unix Philosophy:** Designed to be used in pipelines (piping to clipboard or env files).
+*   **Security-First:** Implementation relies strictly on `crypto/rand` for maximum entropy.
+*   **Zero Dependencies:** Built entirely with the Go standard library for portability.
+
+[**→ View Source**](https://github.com/theaaronn/keycrypt)
 
 ---
 
